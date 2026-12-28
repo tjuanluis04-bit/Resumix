@@ -1,0 +1,51 @@
+package com.resumix.app.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Paleta "papel y tinta": pergamino cálido, tinta granate y dorado de lomo de libro.
+
+// ---- Claro ----
+val LightBackground = Color(0xFFFBF3E7)
+val LightSurface = Color(0xFFFFF9EF)
+val LightSurfaceContainerLowest = Color(0xFFFFFFFF)
+val LightSurfaceContainerLow = Color(0xFFF7EBDA)
+val LightSurfaceContainer = Color(0xFFF3E6D2)
+val LightSurfaceContainerHigh = Color(0xFFEEDFC8)
+val LightSurfaceContainerHighest = Color(0xFFE9D9BF)
+val LightOnSurface = Color(0xFF2A1D16)
+val LightOnSurfaceVariant = Color(0xFF5E4A3E)
+val LightOutline = Color(0xFF8C7566)
+val LightOutlineVariant = Color(0xFFD9C7AF)
+val LightPrimary = Color(0xFF7A2E2E)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFF4D6CF)
+val LightOnPrimaryContainer = Color(0xFF3B0D0D)
+val LightSecondary = Color(0xFF8A6A1F)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFF6E2A8)
+val LightOnSecondaryContainer = Color(0xFF2B1F00)
+val LightError = Color(0xFFB3261E)
+val LightOnError = Color(0xFFFFFFFF)
+
+// ---- Oscuro ----
+val DarkBackground = Color(0xFF1C1411)
+val DarkSurface = Color(0xFF1C1411)
+val DarkSurfaceContainerLowest = Color(0xFF150E0B)
+val DarkSurfaceContainerLow = Color(0xFF241A16)
+val DarkSurfaceContainer = Color(0xFF2A1F1A)
+val DarkSurfaceContainerHigh = Color(0xFF342822)
+val DarkSurfaceContainerHighest = Color(0xFF3E3029)
+val DarkOnSurface = Color(0xFFF1E5D3)
+val DarkOnSurfaceVariant = Color(0xFFCDB9A3)
+val DarkOutline = Color(0xFF9A8574)
+val DarkOutlineVariant = Color(0xFF4A3B31)
+val DarkPrimary = Color(0xFFE8A39A)
+val DarkOnPrimary = Color(0xFF4A1414)
+val DarkPrimaryContainer = Color(0xFF6A2323)
+val DarkOnPrimaryContainer = Color(0xFFFFDAD4)
+val DarkSecondary = Color(0xFFE3C374)
+val DarkOnSecondary = Color(0xFF3A2A00)
+val DarkSecondaryContainer = Color(0xFF54400B)
+val DarkOnSecondaryContainer = Color(0xFFFFE9B0)
+val DarkError = Color(0xFFF2B8B5)
+val DarkOnError = Color(0xFF601410)
